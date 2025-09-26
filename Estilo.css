@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #c3dfff, #ffc3de);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    color: #1a2b5f;
+}
+
+/* Título */
+h3 {
+    font-family: 'Brush Script MT', cursive;
+    color: #0d3b66;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* Etiquetas */
+label {
+    font-size: 1.1em;
+    color: #1a2b5f;
+}
+
+/* Inputs de texto y número */
+input[type="text"],
+input[type="number"] {
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 12px;
+    border: 2px solid #7ea1d8;
+    outline: none;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+/* Cambia el borde al enfocar el input */
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #ff6f91;
+    box-shadow: 0 0 8px rgba(255, 111, 145, 0.5);
+}
+
+/* Botón */
+button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efecto hover del botón */
+button:hover {
+    background-color: #ff6f91;
+    box-shadow: 0 4px 12px rgba(255, 111, 145, 0.5);
+}
+
+/* Pequeños ajustes de espaciado */
+br {
+    line-height: 1.5em;
+}
